@@ -217,3 +217,11 @@ Delete the team's notification emails in the `kontakt@` inbox on the same schedu
 
 - Trim the fonts (about 106 KB for the Latin subsets): drop JetBrains Mono, which only labels use, or subset the fonts further
 - Serve photos as AVIF with a WebP fallback (`<Picture>`), about 25-30% smaller, once the gallery grows. It slows builds down
+
+### Articles and events page
+
+- Redesign the search component
+
+### Theme
+
+- Dark theme
