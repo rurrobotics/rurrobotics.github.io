@@ -19,7 +19,7 @@ const { name, invalid = false, ...attrs } = Astro.props;
 		required
 		aria-invalid={invalid ? "true" : undefined}
 		aria-describedby={invalid ? `${name}-error` : undefined}
-		class="border-4 border-black bg-background px-4 py-3 font-sans text-base text-foreground aria-invalid:border-primary focus-visible:border-tertiary focus-visible:outline-none"
+		class="border-4 border-black bg-background px-4 py-3 font-sans text-base text-foreground placeholder:text-muted aria-invalid:border-primary focus-visible:border-tertiary focus-visible:outline-none"
 	/>
 	{invalid && (
 		<span

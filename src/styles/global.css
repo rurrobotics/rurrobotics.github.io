@@ -21,6 +21,10 @@
 	--accent-foreground: #111111;
 	--tertiary: #001d7d;
 	--tertiary-foreground: #ffffff;
+	--green: #007a3d;
+	--green-foreground: #ffffff;
+	--silver: #b8bcc2;
+	--silver-foreground: #111111;
 	--black: #000000;
 	--black-foreground: #ffffff;
 	--muted: var(--color-neutral-500);
@@ -50,6 +54,10 @@
 	--color-muted-foreground: var(--muted-foreground);
 	--color-tertiary: var(--tertiary);
 	--color-tertiary-foreground: var(--tertiary-foreground);
+	--color-green: var(--green);
+	--color-green-foreground: var(--green-foreground);
+	--color-silver: var(--silver);
+	--color-silver-foreground: var(--silver-foreground);
 	--color-border: var(--border);
 	--color-ink-muted: var(--ink-muted);
 }

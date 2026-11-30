@@ -1,5 +1,12 @@
 ---
-import { Image } from "astro:assets";
+import {
+	CircuitBoard,
+	CodeXml,
+	Cog,
+	Megaphone,
+	PenTool,
+	Truck,
+} from "@lucide/astro";
 import PageLayout from "@layouts/PageLayout.astro";
 import Section from "@components/ui/Section.astro";
 import SectionTitle from "@components/ui/SectionTitle.astro";
@@ -13,6 +20,8 @@ export const prerender = false;
 if (!locales.includes(Astro.params.lang as Locale)) {
 	return new Response(null, { status: 404 });
 }
+
+// Offsets mirror AboutSection's: they must stay inside Section's padding.
 ---
 
 <PageLayout
@@ -21,71 +30,109 @@ if (!locales.includes(Astro.params.lang as Locale)) {
 	image={team}
 	showJoinSection={false}
 >
-	<Section color="primary" class="relative isolate grow overflow-hidden">
-		<SectionTitle slot="title" as="h1" size="large" dot={false}>
-			Join us
-		</SectionTitle>
-
-		<div
-			aria-hidden="true"
-			class="absolute -top-16 -right-12 -z-10 size-56 bg-secondary sm:size-72"
-		></div>
-		<div
-			aria-hidden="true"
-			class="absolute -bottom-28 -left-24 -z-10 size-72 rounded-full border-[3.5rem] border-background"
-		></div>
-		<div
-			aria-hidden="true"
-			class="absolute top-1/2 -right-6 -z-10 hidden h-40 w-5 bg-black lg:block"
-		></div>
-
-		<div class="relative grid items-start gap-12 lg:grid-cols-[1fr_30rem]">
-			<div class="flex flex-col gap-8">
-				<p class="max-w-184 text-lg leading-relaxed">
+	<Section class="grow">
+		<div class="grid items-start gap-14 lg:grid-cols-[1fr_30rem] xl:gap-24">
+			<div>
+				<SectionTitle as="h1" size="large">
+					Join us
+				</SectionTitle>
+				<p class="max-w-184 text-lg leading-relaxed md:text-xl">
 					Meet new people and learn from more experienced members
 					while you compete. We take students from any faculty and any
 					year, no background needed.
 				</p>
 
-				<div>
-					<h2 class="font-mono text-sm font-bold tracking-widest uppercase">
-						What happens next
-					</h2>
-					<ol class="mt-4 flex flex-col gap-3">
-						<li class="flex gap-4">
-							<span class="font-mono font-bold">01</span>
-							<span>Fill in the form.</span>
-						</li>
-						<li class="flex gap-4">
-							<span class="font-mono font-bold">02</span>
-							<span>
-								We email you when the selection round starts.
-							</span>
-						</li>
-						<li class="flex gap-4">
-							<span class="font-mono font-bold">03</span>
-							<span>Pass the round and pick a project.</span>
-						</li>
-					</ol>
-				</div>
-
-				<Image
-					src={team}
-					alt="The RUR Robotics team"
-					width={960}
-					widths={[480, 960]}
-					sizes="(min-width: 1024px) 576px, 100vw"
-					class="hidden h-72 w-full max-w-xl border-4 border-black object-cover lg:block"
-				/>
+				<h2 class="mt-12 mb-6 font-display text-2xl font-bold uppercase">
+					What you can work on
+				</h2>
+				<ul class="grid gap-4 sm:grid-cols-2">
+					<li class="flex flex-col border-4">
+						<div class="flex items-center gap-3 bg-tertiary px-4 py-2.5 text-tertiary-foreground">
+							<CodeXml class="size-5 shrink-0" />
+							<h3 class="font-display text-lg font-bold uppercase">
+								Software
+							</h3>
+						</div>
+						<p class="p-4 text-sm leading-snug">
+							Programs the robot: how it moves, sees the field and
+							decides what to do next.
+						</p>
+					</li>
+					<li class="flex flex-col border-4">
+						<div class="flex items-center gap-3 bg-green px-4 py-2.5 text-green-foreground">
+							<CircuitBoard class="size-5 shrink-0" />
+							<h3 class="font-display text-lg font-bold uppercase">
+								Electronics
+							</h3>
+						</div>
+						<p class="p-4 text-sm leading-snug">
+							Designs the circuit boards that power the robot and
+							connect its motors and sensors.
+						</p>
+					</li>
+					<li class="flex flex-col border-4">
+						<div class="flex items-center gap-3 bg-secondary px-4 py-2.5 text-secondary-foreground">
+							<Cog class="size-5 shrink-0" />
+							<h3 class="font-display text-lg font-bold uppercase">
+								Mechanics
+							</h3>
+						</div>
+						<p class="p-4 text-sm leading-snug">
+							Designs and builds the robot's body and the
+							mechanisms that carry out competition tasks.
+						</p>
+					</li>
+					<li class="flex flex-col border-4">
+						<div class="flex items-center gap-3 bg-primary px-4 py-2.5 text-primary-foreground">
+							<PenTool class="size-5 shrink-0" />
+							<h3 class="font-display text-lg font-bold uppercase">
+								Design
+							</h3>
+						</div>
+						<p class="p-4 text-sm leading-snug">
+							Gives the club its look, from event posters to
+							social media posts.
+						</p>
+					</li>
+					<li class="flex flex-col border-4">
+						<div class="flex items-center gap-3 bg-accent px-4 py-2.5 text-accent-foreground">
+							<Megaphone class="size-5 shrink-0" />
+							<h3 class="font-display text-lg font-bold uppercase">
+								Marketing
+							</h3>
+						</div>
+						<p class="p-4 text-sm leading-snug">
+							Tells people about the club: runs our social media,
+							writes announcements and finds sponsors.
+						</p>
+					</li>
+					<li class="flex flex-col border-4">
+						<div class="flex items-center gap-3 bg-silver px-4 py-2.5 text-silver-foreground">
+							<Truck class="size-5 shrink-0" />
+							<h3 class="font-display text-lg font-bold uppercase">
+								Logistics
+							</h3>
+						</div>
+						<p class="p-4 text-sm leading-snug">
+							Organizes events and trips to competitions, and
+							keeps track of parts and equipment.
+						</p>
+					</li>
+				</ul>
 			</div>
-			<div class="relative">
+
+			<div class="relative lg:mt-4">
 				<div
 					aria-hidden="true"
-					class="absolute -top-4.5 -left-4.5 size-20 bg-secondary sm:size-24"
+					class="absolute -top-4.5 -left-4.5 size-20 bg-secondary sm:size-26"
 				></div>
 				<div
 					aria-hidden="true"
-					class="absolute -right-4 -bottom-4 size-24 rounded-full border-10 border-background sm:size-28"
+					class="absolute -right-4 -bottom-4 size-24 rounded-full border-10 border-tertiary sm:size-33 sm:border-14 lg:-right-6.5 lg:-bottom-6.5"
+				></div>
+				<div
+					aria-hidden="true"
+					class="absolute bottom-24 -left-4 h-28 w-3 bg-primary sm:h-35 sm:w-4 lg:-left-8.5"
 				></div>
 				<JoinForm />
 			</div>

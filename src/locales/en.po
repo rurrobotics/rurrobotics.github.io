@@ -141,7 +141,6 @@ msgid "Source"
 msgstr "Source"
 
 #: src/components/sections/AboutSection.astro
-#: src/pages/[lang]/join/index.astro
 msgid "The RUR Robotics team"
 msgstr "The RUR Robotics team"
 
@@ -246,10 +245,6 @@ msgstr "Year of study"
 msgid "Apply to join RUR Robotics, the robotics club of the School of Electrical Engineering at the University of Belgrade."
 msgstr "Apply to join RUR Robotics, the robotics club of the School of Electrical Engineering at the University of Belgrade."
 
-#: src/pages/[lang]/join/index.astro
-msgid "What happens next"
-msgstr "What happens next"
-
 #: src/components/ui/JoinForm.astro
 msgid "Thanks! We got your application and will be in touch soon."
 msgstr "Thanks! We got your application and will be in touch soon."
@@ -257,18 +252,6 @@ msgstr "Thanks! We got your application and will be in touch soon."
 #: src/components/ui/JoinForm.astro
 msgid "Something went wrong. Check your answers and try again."
 msgstr "Something went wrong. Check your answers and try again."
-
-#: src/pages/[lang]/join/index.astro
-msgid "Fill in the form."
-msgstr "Fill in the form."
-
-#: src/pages/[lang]/join/index.astro
-msgid "We email you when the selection round starts."
-msgstr "We email you when the selection round starts."
-
-#: src/pages/[lang]/join/index.astro
-msgid "Pass the round and pick a project."
-msgstr "Pass the round and pick a project."
 
 #: src/components/ui/JoinForm.astro
 msgid "Enter your name."
@@ -430,3 +413,63 @@ msgstr "Bulevar kralja Aleksandra 73"
 #: src/pages/[lang]/index.astro
 msgid "Belgrade"
 msgstr "Belgrade"
+
+#: src/pages/[lang]/join/index.astro
+msgid "Software"
+msgstr "Software"
+
+#: src/pages/[lang]/join/index.astro
+msgid "Electronics"
+msgstr "Electronics"
+
+#: src/pages/[lang]/join/index.astro
+msgid "Mechanics"
+msgstr "Mechanics"
+
+#: src/pages/[lang]/join/index.astro
+msgid "Design"
+msgstr "Design"
+
+#: src/pages/[lang]/join/index.astro
+msgid "What you can work on"
+msgstr "What you can work on"
+
+#: src/pages/[lang]/join/index.astro
+msgid "Programs the robot: how it moves, sees the field and decides what to do next."
+msgstr "Programs the robot: how it moves, sees the field and decides what to do next."
+
+#: src/pages/[lang]/join/index.astro
+msgid "Designs the circuit boards that power the robot and connect its motors and sensors."
+msgstr "Designs the circuit boards that power the robot and connect its motors and sensors."
+
+#: src/pages/[lang]/join/index.astro
+msgid "Designs and builds the robot's body and the mechanisms that carry out competition tasks."
+msgstr "Designs and builds the robot's body and the mechanisms that carry out competition tasks."
+
+#: src/pages/[lang]/join/index.astro
+msgid "Gives the club its look, from event posters to social media posts."
+msgstr "Gives the club its look, from event posters to social media posts."
+
+#: src/pages/[lang]/join/index.astro
+msgid "Marketing"
+msgstr "Marketing"
+
+#: src/pages/[lang]/join/index.astro
+msgid "Tells people about the club: runs our social media, writes announcements and finds sponsors."
+msgstr "Tells people about the club: runs our social media, writes announcements and finds sponsors."
+
+#: src/pages/[lang]/join/index.astro
+msgid "Logistics"
+msgstr "Logistics"
+
+#: src/pages/[lang]/join/index.astro
+msgid "Organizes events and trips to competitions, and keeps track of parts and equipment."
+msgstr "Organizes events and trips to competitions, and keeps track of parts and equipment."
+
+#: src/components/ui/JoinForm.astro
+msgid "Petar Petrović"
+msgstr "Petar Petrović"
+
+#: src/components/ui/JoinForm.astro
+msgid "School of Electrical Engineering"
+msgstr "School of Electrical Engineering"

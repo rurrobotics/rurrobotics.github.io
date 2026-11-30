@@ -26,11 +26,16 @@ const values: Record<string, string> = result?.error
 	method="POST"
 	action={actions.apply}
 	novalidate
-	class="relative flex flex-col gap-5 border-4 border-black bg-background p-6 text-foreground sm:p-8"
+	class="relative flex flex-col gap-5 border-4 border-black bg-background p-5 text-foreground sm:p-8"
 >
+	<div
+		aria-hidden="true"
+		class="-mx-5 -mt-5 mb-1 h-3.5 bg-primary sm:-mx-8 sm:-mt-8"
+	></div>
 	<FormField
 		name="name"
 		autocomplete="name"
+		placeholder="Petar Petrović"
 		minlength={2}
 		value={values.name}
 		invalid={!!invalid.name}
@@ -42,6 +47,7 @@ const values: Record<string, string> = result?.error
 		name="email"
 		type="email"
 		autocomplete="email"
+		placeholder="petar@example.com"
 		value={values.email}
 		invalid={!!invalid.email}
 	>
@@ -52,6 +58,7 @@ const values: Record<string, string> = result?.error
 		name="phone"
 		type="tel"
 		autocomplete="tel"
+		placeholder="+381 64 123 4567"
 		pattern="\+?[0-9 ()/\-]{6,20}"
 		value={values.phone}
 		invalid={!!invalid.phone}
@@ -61,6 +68,7 @@ const values: Record<string, string> = result?.error
 	</FormField>
 	<FormField
 		name="faculty"
+		placeholder="School of Electrical Engineering"
 		minlength={2}
 		value={values.faculty}
 		invalid={!!invalid.faculty}
@@ -73,6 +81,7 @@ const values: Record<string, string> = result?.error
 		type="number"
 		min={1}
 		max={6}
+		placeholder="2"
 		value={values.year}
 		invalid={!!invalid.year}
 	>
@@ -127,7 +136,7 @@ const values: Record<string, string> = result?.error
 	</p>
 	<button
 		type="submit"
-		class="group wipe wipe-left wipe-primary mt-2 inline-flex items-center justify-between gap-3 border-4 border-black bg-foreground px-6 py-3 font-mono text-sm font-bold tracking-widest text-background uppercase cursor-pointer"
+		class="group wipe wipe-left wipe-tertiary mt-2 inline-flex items-center justify-between gap-3 border-4 border-black bg-primary px-6 py-3 font-mono text-sm font-bold tracking-widest text-primary-foreground uppercase cursor-pointer"
 	>
 		<span>Send application</span>
 		<MoveRight class="size-5 transition-transform group-hover:translate-x-0.5" />

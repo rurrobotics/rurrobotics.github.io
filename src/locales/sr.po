@@ -141,7 +141,6 @@ msgid "Source"
 msgstr "Izvorni kod"
 
 #: src/components/sections/AboutSection.astro
-#: src/pages/[lang]/join/index.astro
 msgid "The RUR Robotics team"
 msgstr "Tim RUR Robotike"
 
@@ -246,10 +245,6 @@ msgstr "Godina studija"
 msgid "Apply to join RUR Robotics, the robotics club of the School of Electrical Engineering at the University of Belgrade."
 msgstr "Prijavi se za članstvo u RUR Robotici, klubu robotike Elektrotehničkog fakulteta Univerziteta u Beogradu."
 
-#: src/pages/[lang]/join/index.astro
-msgid "What happens next"
-msgstr "Šta sledi"
-
 #: src/components/ui/JoinForm.astro
 msgid "Thanks! We got your application and will be in touch soon."
 msgstr "Hvala! Primili smo tvoju prijavu i uskoro ćemo ti se javiti."
@@ -257,18 +252,6 @@ msgstr "Hvala! Primili smo tvoju prijavu i uskoro ćemo ti se javiti."
 #: src/components/ui/JoinForm.astro
 msgid "Something went wrong. Check your answers and try again."
 msgstr "Nešto je pošlo po zlu. Proveri odgovore i pokušaj ponovo."
-
-#: src/pages/[lang]/join/index.astro
-msgid "Fill in the form."
-msgstr "Popuni formular."
-
-#: src/pages/[lang]/join/index.astro
-msgid "We email you when the selection round starts."
-msgstr "Mejlom ti javljamo kada počinje krug selekcije."
-
-#: src/pages/[lang]/join/index.astro
-msgid "Pass the round and pick a project."
-msgstr "Prođi krug i izaberi projekat."
 
 #: src/components/ui/JoinForm.astro
 msgid "Enter your name."
@@ -430,3 +413,63 @@ msgstr ""
 #: src/pages/[lang]/index.astro
 msgid "Belgrade"
 msgstr ""
+
+#: src/pages/[lang]/join/index.astro
+msgid "Software"
+msgstr "Softver"
+
+#: src/pages/[lang]/join/index.astro
+msgid "Electronics"
+msgstr "Elektronika"
+
+#: src/pages/[lang]/join/index.astro
+msgid "Mechanics"
+msgstr "Mehanika"
+
+#: src/pages/[lang]/join/index.astro
+msgid "Design"
+msgstr "Dizajn"
+
+#: src/pages/[lang]/join/index.astro
+msgid "What you can work on"
+msgstr "Na čemu možeš da radiš"
+
+#: src/pages/[lang]/join/index.astro
+msgid "Programs the robot: how it moves, sees the field and decides what to do next."
+msgstr "Programira robota: kako se kreće, kako vidi teren i kako odlučuje šta će sledeće da uradi."
+
+#: src/pages/[lang]/join/index.astro
+msgid "Designs the circuit boards that power the robot and connect its motors and sensors."
+msgstr "Projektuje štampane ploče koje napajaju robota i povezuju njegove motore i senzore."
+
+#: src/pages/[lang]/join/index.astro
+msgid "Designs and builds the robot's body and the mechanisms that carry out competition tasks."
+msgstr "Projektuje i pravi telo robota i mehanizme koji izvršavaju zadatke na takmičenju."
+
+#: src/pages/[lang]/join/index.astro
+msgid "Gives the club its look, from event posters to social media posts."
+msgstr "Daje klubu njegov izgled, od postera za događaje do objava na društvenim mrežama."
+
+#: src/pages/[lang]/join/index.astro
+msgid "Marketing"
+msgstr "Marketing"
+
+#: src/pages/[lang]/join/index.astro
+msgid "Tells people about the club: runs our social media, writes announcements and finds sponsors."
+msgstr "Priča o klubu: vodi naše društvene mreže, piše objave i pronalazi sponzore."
+
+#: src/pages/[lang]/join/index.astro
+msgid "Logistics"
+msgstr "Logistika"
+
+#: src/pages/[lang]/join/index.astro
+msgid "Organizes events and trips to competitions, and keeps track of parts and equipment."
+msgstr "Organizuje događaje i putovanja na takmičenja i vodi računa o delovima i opremi."
+
+#: src/components/ui/JoinForm.astro
+msgid "Petar Petrović"
+msgstr "Petar Petrović"
+
+#: src/components/ui/JoinForm.astro
+msgid "School of Electrical Engineering"
+msgstr "Elektrotehnički fakultet"
