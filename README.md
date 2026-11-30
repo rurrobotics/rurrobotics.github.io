@@ -199,14 +199,6 @@ Delete the team's notification emails in the `kontakt@` inbox on the same schedu
 
 ## TODO
 
-### Join form and emails
-
-- After deploying, check the live headers: `curl -sI https://rurrobotics.com/en/join/ | grep -i "content-security\|referrer\|permissions\|x-frame"`, and load the join page once to see that the Turnstile widget still appears
-- Deploy the email function so the confirmation no longer includes the applicant's name: `git pull`, then `npx supabase functions deploy application-emails --use-api`
-- Delete the test applications left by the rate-limit test (once), in the SQL editor: `delete from applications where email = 'test@example.invalid';`, and delete the "Nova prijava: Test Person" emails in the `kontakt@` inbox
-- Check in Workers → Observability that real applications aren't being refused with `TOO_MANY_REQUESTS`, for example from the faculty wifi, where many students share one IP; raise `limit` in `wrangler.jsonc` if they are
-- Optional, stronger than a per-minute cap: limit confirmations per address per day, for example in the `applications` trigger, and add a Cloudflare WAF rate-limiting rule for `POST /*/join/` in the dashboard
-
 ### Articles page
 
 - Translations for `COPY`/`COPIED`
