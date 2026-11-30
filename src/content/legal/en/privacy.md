@@ -1,7 +1,7 @@
 ---
 title: "Privacy policy"
 description: "How the Rossum's Universal Robots association processes personal data collected through the application form."
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 
 This policy describes how the Rossum's Universal Robots association processes the personal data you submit through the [application form](/en/join/), in accordance with the Serbian Law on Personal Data Protection ("Official Gazette of the RS", No. 87/2018).
@@ -15,7 +15,7 @@ Email: [contact@rurrobotics.com](mailto:contact@rurrobotics.com)
 
 ## 2. Data we process
 
-- name, email address, phone number, faculty and year of study, as entered in the form;
+- name, email address, phone number, faculty, year of study and the department you would like to join, as entered in the form;
 - IP address and technical browser data, used solely to protect the form against abuse.
 
 The website does not use tracking cookies or analytics tools.

@@ -40,6 +40,14 @@ export const server = {
 				.regex(/^\+?[0-9 ()/-]{6,20}$/),
 			faculty: z.string().trim().min(2).max(100),
 			year: z.coerce.number().int().min(1).max(6),
+			department: z.enum([
+				"software",
+				"electronics",
+				"mechanics",
+				"design",
+				"marketing",
+				"logistics",
+			]),
 			// Added by the Turnstile widget; missing when JS is off.
 			"cf-turnstile-response": z.string().default(""),
 		}),

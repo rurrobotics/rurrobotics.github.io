@@ -42,6 +42,7 @@ export type Database = {
 			applications: {
 				Row: {
 					created_at: string;
+					department: string | null;
 					email: string;
 					faculty: string;
 					id: number;
@@ -52,6 +53,7 @@ export type Database = {
 				};
 				Insert: {
 					created_at?: string;
+					department?: string | null;
 					email: string;
 					faculty: string;
 					id?: never;
@@ -62,6 +64,7 @@ export type Database = {
 				};
 				Update: {
 					created_at?: string;
+					department?: string | null;
 					email?: string;
 					faculty?: string;
 					id?: never;

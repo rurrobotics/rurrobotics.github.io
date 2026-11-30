@@ -414,18 +414,23 @@ msgstr ""
 msgid "Belgrade"
 msgstr ""
 
+#: src/components/ui/JoinForm.astro
 #: src/pages/[lang]/join/index.astro
 msgid "Software"
 msgstr "Софтвер"
 
+#: src/components/ui/JoinForm.astro
+#: src/components/ui/JoinForm.astro
 #: src/pages/[lang]/join/index.astro
 msgid "Electronics"
 msgstr "Електроника"
 
+#: src/components/ui/JoinForm.astro
 #: src/pages/[lang]/join/index.astro
 msgid "Mechanics"
 msgstr "Механика"
 
+#: src/components/ui/JoinForm.astro
 #: src/pages/[lang]/join/index.astro
 msgid "Design"
 msgstr "Дизајн"
@@ -450,6 +455,7 @@ msgstr "Пројектује и прави тело робота и механи
 msgid "Gives the club its look, from event posters to social media posts."
 msgstr "Даје клубу његов изглед, од постера за догађаје до објава на друштвеним мрежама."
 
+#: src/components/ui/JoinForm.astro
 #: src/pages/[lang]/join/index.astro
 msgid "Marketing"
 msgstr "Маркетинг"
@@ -458,6 +464,7 @@ msgstr "Маркетинг"
 msgid "Tells people about the club: runs our social media, writes announcements and finds sponsors."
 msgstr "Прича о клубу: води наше друштвене мреже, пише објаве и проналази спонзоре."
 
+#: src/components/ui/JoinForm.astro
 #: src/pages/[lang]/join/index.astro
 msgid "Logistics"
 msgstr "Логистика"
@@ -473,3 +480,11 @@ msgstr "Петар Петровић"
 #: src/components/ui/JoinForm.astro
 msgid "School of Electrical Engineering"
 msgstr "Електротехнички факултет"
+
+#: src/components/ui/JoinForm.astro
+msgid "Choose a department."
+msgstr "Изабери одсек."
+
+#: src/components/ui/JoinForm.astro
+msgid "Department"
+msgstr "Одсек"

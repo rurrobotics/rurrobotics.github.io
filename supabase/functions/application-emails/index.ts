@@ -13,6 +13,7 @@ interface Application {
 	phone: string;
 	faculty: string;
 	year: number;
+	department: string | null;
 	locale: Locale;
 	created_at: string;
 }
@@ -75,6 +76,7 @@ Deno.serve(async (request) => {
 			`Telefon: ${application.phone}`,
 			`Fakultet: ${application.faculty}`,
 			`Godina: ${application.year}`,
+			`Odsek: ${application.department}`,
 			`Jezik: ${application.locale}`,
 			`Poslato: ${application.created_at}`,
 		].join("\n"),

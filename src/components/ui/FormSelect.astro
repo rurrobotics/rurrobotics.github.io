@@ -1,0 +1,44 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import { ChevronDown } from "@lucide/astro";
+
+interface Props extends HTMLAttributes<"select"> {
+	name: string;
+	invalid?: boolean;
+}
+
+const { name, invalid = false, ...attrs } = Astro.props;
+---
+
+<label class="flex flex-col gap-2">
+	<span class="font-mono text-xs font-bold tracking-widest uppercase">
+		<slot name="label" />
+		<span aria-hidden="true" class="text-primary ml-0.5">
+			*
+		</span>
+	</span>
+	<span class="relative">
+		<select
+			{name}
+			{...attrs}
+			required
+			aria-invalid={invalid ? "true" : undefined}
+			aria-describedby={invalid ? `${name}-error` : undefined}
+			class="w-full cursor-pointer appearance-none border-4 border-black bg-background py-3 pr-12 pl-4 font-sans text-base text-foreground has-[option[value='']:checked]:text-muted aria-invalid:border-primary focus-visible:border-tertiary focus-visible:outline-none"
+		>
+			<slot />
+		</select>
+		<ChevronDown
+			aria-hidden="true"
+			class="pointer-events-none absolute top-1/2 right-4 size-5 -translate-y-1/2"
+		/>
+	</span>
+	{invalid && (
+		<span
+			id={`${name}-error`}
+			class="font-mono text-xs font-bold text-primary"
+		>
+			<slot name="error" />
+		</span>
+	)}
+</label>

@@ -414,18 +414,23 @@ msgstr "Bulevar kralja Aleksandra 73"
 msgid "Belgrade"
 msgstr "Belgrade"
 
+#: src/components/ui/JoinForm.astro
 #: src/pages/[lang]/join/index.astro
 msgid "Software"
 msgstr "Software"
 
+#: src/components/ui/JoinForm.astro
+#: src/components/ui/JoinForm.astro
 #: src/pages/[lang]/join/index.astro
 msgid "Electronics"
 msgstr "Electronics"
 
+#: src/components/ui/JoinForm.astro
 #: src/pages/[lang]/join/index.astro
 msgid "Mechanics"
 msgstr "Mechanics"
 
+#: src/components/ui/JoinForm.astro
 #: src/pages/[lang]/join/index.astro
 msgid "Design"
 msgstr "Design"
@@ -450,6 +455,7 @@ msgstr "Designs and builds the robot's body and the mechanisms that carry out co
 msgid "Gives the club its look, from event posters to social media posts."
 msgstr "Gives the club its look, from event posters to social media posts."
 
+#: src/components/ui/JoinForm.astro
 #: src/pages/[lang]/join/index.astro
 msgid "Marketing"
 msgstr "Marketing"
@@ -458,6 +464,7 @@ msgstr "Marketing"
 msgid "Tells people about the club: runs our social media, writes announcements and finds sponsors."
 msgstr "Tells people about the club: runs our social media, writes announcements and finds sponsors."
 
+#: src/components/ui/JoinForm.astro
 #: src/pages/[lang]/join/index.astro
 msgid "Logistics"
 msgstr "Logistics"
@@ -473,3 +480,11 @@ msgstr "Petar Petrović"
 #: src/components/ui/JoinForm.astro
 msgid "School of Electrical Engineering"
 msgstr "School of Electrical Engineering"
+
+#: src/components/ui/JoinForm.astro
+msgid "Choose a department."
+msgstr "Choose a department."
+
+#: src/components/ui/JoinForm.astro
+msgid "Department"
+msgstr "Department"

@@ -1,7 +1,7 @@
 ---
 title: "Politika privatnosti"
 description: "Kako udruženje Rosumovi Univerzalni Roboti obrađuje podatke o ličnosti prikupljene putem formulara za prijavu."
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 
 Ova politika opisuje kako udruženje Rosumovi Univerzalni Roboti obrađuje podatke o ličnosti koje nam dostavljate putem [formulara za prijavu](/sr/join/), u skladu sa Zakonom o zaštiti podataka o ličnosti („Službeni glasnik RS”, br. 87/2018).
@@ -15,7 +15,7 @@ Imejl: [kontakt@rurrobotics.com](mailto:kontakt@rurrobotics.com)
 
 ## 2. Podaci koje obrađujemo
 
-- ime i prezime, imejl adresa, broj telefona, fakultet i godina studija, koje unosite u formular;
+- ime i prezime, imejl adresa, broj telefona, fakultet, godina studija i odsek kojem želite da se pridružite, koje unosite u formular;
 - IP adresa i tehnički podaci o pregledaču, koji se koriste isključivo za zaštitu formulara od zloupotrebe.
 
 Sajt ne koristi kolačiće za praćenje niti alate za analitiku.

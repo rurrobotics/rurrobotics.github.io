@@ -3,6 +3,7 @@ import { MoveRight } from "@lucide/astro";
 import { actions, isInputError } from "astro:actions";
 import { TURNSTILE_SITE_KEY } from "astro:env/server";
 import FormField from "@components/ui/FormField.astro";
+import FormSelect from "@components/ui/FormSelect.astro";
 import { pageLocale } from "@locales/utils";
 
 const locale = pageLocale(Astro.currentLocale);
@@ -76,18 +77,60 @@ const values: Record<string, string> = result?.error
 		<span slot="label">Faculty</span>
 		<span slot="error">Enter your faculty.</span>
 	</FormField>
-	<FormField
-		name="year"
-		type="number"
-		min={1}
-		max={6}
-		placeholder="2"
-		value={values.year}
-		invalid={!!invalid.year}
-	>
-		<span slot="label">Year of study</span>
-		<span slot="error">Enter a year from 1 to 6.</span>
-	</FormField>
+	<div class="grid gap-5 sm:grid-cols-2">
+		<FormField
+			name="year"
+			type="number"
+			min={1}
+			max={6}
+			placeholder="2"
+			value={values.year}
+			invalid={!!invalid.year}
+		>
+			<span slot="label">Year of study</span>
+			<span slot="error">Enter a year from 1 to 6.</span>
+		</FormField>
+		<FormSelect name="department" invalid={!!invalid.department}>
+			<span slot="label">Department</span>
+			<option value="" disabled hidden selected={!values.department}>
+				Electronics
+			</option>
+			<option
+				value="software"
+				selected={values.department === "software"}
+			>
+				Software
+			</option>
+			<option
+				value="electronics"
+				selected={values.department === "electronics"}
+			>
+				Electronics
+			</option>
+			<option
+				value="mechanics"
+				selected={values.department === "mechanics"}
+			>
+				Mechanics
+			</option>
+			<option value="design" selected={values.department === "design"}>
+				Design
+			</option>
+			<option
+				value="marketing"
+				selected={values.department === "marketing"}
+			>
+				Marketing
+			</option>
+			<option
+				value="logistics"
+				selected={values.department === "logistics"}
+			>
+				Logistics
+			</option>
+			<span slot="error">Choose a department.</span>
+		</FormSelect>
+	</div>
 	<div
 		class="cf-turnstile"
 		data-sitekey={TURNSTILE_SITE_KEY}
