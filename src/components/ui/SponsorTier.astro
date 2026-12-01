@@ -1,4 +1,5 @@
 ---
+import type { Color } from "@lib/colors";
 import type { ComponentProps } from "astro/types";
 import SponsorTile from "@components/ui/SponsorTile.astro";
 
@@ -7,7 +8,7 @@ type Sponsor = ComponentProps<typeof SponsorTile>;
 interface Props {
 	sponsors: Sponsor[];
 	size: NonNullable<Sponsor["size"]>;
-	color: "primary" | "secondary" | "accent" | "tertiary";
+	color: Color;
 }
 
 const { sponsors, size, color } = Astro.props;

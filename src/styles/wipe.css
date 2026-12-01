@@ -83,6 +83,14 @@
 	--wipe-accent: var(--tertiary);
 	--wipe-accent-fg: var(--tertiary-foreground);
 }
+.wipe-green {
+	--wipe-accent: var(--green);
+	--wipe-accent-fg: var(--green-foreground);
+}
+.wipe-silver {
+	--wipe-accent: var(--silver);
+	--wipe-accent-fg: var(--silver-foreground);
+}
 .wipe-black {
 	--wipe-accent: var(--black);
 	--wipe-accent-fg: var(--black-foreground);

@@ -1,8 +1,9 @@
 ---
+import type { Color } from "@lib/colors";
 import type { HTMLAttributes } from "astro/types";
 
 interface Props extends HTMLAttributes<"button"> {
-	color?: "primary" | "secondary" | "accent" | "tertiary";
+	color?: Color;
 }
 
 const { color, class: className, ...attrs } = Astro.props;

@@ -1,9 +1,10 @@
 ---
+import type { Color } from "@lib/colors";
 import { MoveUpRight } from "@lucide/astro";
 
 interface Props {
 	href: string;
-	color?: "primary" | "secondary" | "accent" | "tertiary";
+	color?: Color;
 }
 
 const { href, color = "tertiary" } = Astro.props;

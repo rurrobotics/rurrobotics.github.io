@@ -1,4 +1,5 @@
 ---
+import type { Color } from "@lib/colors";
 import type { Project } from "@lib/projects";
 import { pageLocale } from "@locales/utils";
 import { MoveRight } from "@lucide/astro";
@@ -6,7 +7,7 @@ import Badge from "@components/ui/Badge.astro";
 
 interface Props {
 	project: Project;
-	color?: "primary" | "secondary" | "accent" | "tertiary";
+	color?: Color;
 }
 
 const { project, color = "primary" } = Astro.props;

@@ -1,8 +1,9 @@
 ---
+import type { Color } from "@lib/colors";
 interface Props {
 	label: string;
 	variant?: "outline" | "solid";
-	color?: "primary" | "secondary" | "accent" | "tertiary";
+	color?: Color;
 	size?: "sm" | "md";
 	class?: string;
 }
