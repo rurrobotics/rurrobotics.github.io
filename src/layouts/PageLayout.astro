@@ -27,7 +27,7 @@ const { showJoinSection = true, articleCategory, ...layoutProps } = Astro.props;
 	<main id="main" tabindex="-1" class="flex grow flex-col outline-none">
 		<slot />
 		{showJoinSection ? (
-			<SectionRow split={0.6} class="mt-auto">
+			<SectionRow split={0.6} breakpoint="xl" class="mt-auto">
 				<JoinSection />
 				<ContactSection />
 			</SectionRow>
