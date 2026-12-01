@@ -12,9 +12,9 @@ const { split = 0.5, class: className } = Astro.props;
 </div>
 
 <style>
-	@media (width >= 64rem) {
+	@media (width >= 80rem) {
 		.section-row {
-			--container: 64rem;
+			--container: 80rem;
 			--first-column: calc(50% + (var(--split) - 0.5) * var(--container));
 			grid-template-columns: var(--first-column) minmax(0, 1fr);
 		}
@@ -25,11 +25,6 @@ const { split = 0.5, class: className } = Astro.props;
 		.section-row > :global(:last-child > div) {
 			max-width: calc((1 - var(--split)) * var(--container));
 			margin-left: 0;
-		}
-	}
-	@media (width >= 80rem) {
-		.section-row {
-			--container: 80rem;
 		}
 	}
 	@media (width >= 96rem) {
