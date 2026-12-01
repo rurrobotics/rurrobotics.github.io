@@ -55,7 +55,7 @@ const gutter = "px-5 sm:px-10 md:px-15";
 const inner = `mx-auto container ${gutter}`;
 ---
 
-<header class="sticky top-0 z-20 border-b-4 border-foreground bg-background">
+<header class="sticky top-0 z-20 border-b-4 border-border bg-background">
 	<div
 		class:list={[
 			"mx-auto container flex items-stretch justify-between",
@@ -117,7 +117,7 @@ const inner = `mx-auto container ${gutter}`;
 		<nav
 			id="mobile-menu"
 			popover
-			class="peer top-16 w-full flex-col border-b-4 border-foreground bg-background text-foreground max-xl:open:flex xl:hidden"
+			class="peer top-16 w-full flex-col border-b-4 border-border bg-background text-foreground max-xl:open:flex xl:hidden"
 		>
 			{links.map((link) => (
 				<NavLink
@@ -134,7 +134,7 @@ const inner = `mx-auto container ${gutter}`;
 			>
 				<span class:list={["block", inner]}>Join us</span>
 			</NavLink>
-			<span class="block border-t-4 border-foreground py-3 font-mono text-xs tracking-wider">
+			<span class="block border-t-4 border-border py-3 font-mono text-xs tracking-wider">
 				<span class:list={["flex gap-1", inner]}>
 					<LocaleSwitcher />
 				</span>

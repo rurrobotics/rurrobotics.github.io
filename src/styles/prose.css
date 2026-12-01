@@ -95,10 +95,10 @@
 
 /* Code */
 .prose :not(pre) > code {
-	@apply rounded-none border-2 border-foreground bg-background px-1.5 py-px font-mono text-sm font-normal text-foreground md:text-base;
+	@apply rounded-none border-2 border-border bg-background px-1.5 py-px font-mono text-sm font-normal text-foreground md:text-base;
 }
 .prose .code-block {
-	@apply my-8 rounded-none border-4 border-foreground;
+	@apply my-8 rounded-none border-4 border-border;
 }
 /* m-0: prose gives every figcaption a margin-top, which would otherwise open a
    gap between the wrapper's border and the header bar. */

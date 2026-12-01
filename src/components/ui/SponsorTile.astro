@@ -39,7 +39,8 @@ const sizeClasses = {
 		"flex items-center justify-center",
 		sizeClasses[size],
 		name === undefined && "border-dashed text-muted",
-		className,
+		// Logos are drawn for a white ground, so tiles keep it in dark mode too.
+		className ?? (logo && "bg-white"),
 	]}
 >
 	{logo ? (

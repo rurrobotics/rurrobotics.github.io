@@ -8,7 +8,14 @@
 
 @plugin "@tailwindcss/typography";
 
-@custom-variant dark (&:is(.dark *));
+@custom-variant dark {
+	@media (prefers-color-scheme: dark) {
+		@slot;
+	}
+	&:where(.dark, .dark *) {
+		@slot;
+	}
+}
 
 :root {
 	--background: #ffffff;
@@ -27,15 +34,29 @@
 	--silver-foreground: #111111;
 	--black: #000000;
 	--black-foreground: #ffffff;
+	--white: #ffffff;
+	--white-foreground: #111111;
+	--footer: #111111;
+	--footer-foreground: #ffffff;
 	--muted: var(--color-neutral-500);
 	--muted-foreground: #ffffff;
 	--border: #000000;
 	--ink-muted: #55503f;
 }
 
+:root,
 .dark {
-	--background: #111111;
-	--foreground: #ffffff;
+	@variant dark {
+		--background: #111111;
+		--foreground: #ffffff;
+		--border: var(--silver);
+		--tertiary: #4563e6;
+		--muted: var(--color-neutral-400);
+		--muted-foreground: #111111;
+		--ink-muted: #a8a08a;
+		--black: #222222;
+		--footer: #000000;
+	}
 }
 
 @theme inline {
@@ -58,6 +79,12 @@
 	--color-green-foreground: var(--green-foreground);
 	--color-silver: var(--silver);
 	--color-silver-foreground: var(--silver-foreground);
+	--color-black: var(--black);
+	--color-black-foreground: var(--black-foreground);
+	--color-white: var(--white);
+	--color-white-foreground: var(--white-foreground);
+	--color-footer: var(--footer);
+	--color-footer-foreground: var(--footer-foreground);
 	--color-border: var(--border);
 	--color-ink-muted: var(--ink-muted);
 }

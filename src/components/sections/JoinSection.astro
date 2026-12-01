@@ -18,7 +18,8 @@ const locale = pageLocale(Astro.currentLocale);
 	</p>
 	<a
 		href={`/${locale}/join/`}
-		class="group wipe wipe-left wipe-black mt-8 inline-flex items-center gap-3 border-4 border-black bg-background px-6 py-3 font-mono text-sm font-bold uppercase tracking-widest text-foreground"
+		class="group wipe wipe-left mt-8 inline-flex items-center gap-3 border-4 border-white-foreground bg-white px-6 py-3 font-mono text-sm font-bold uppercase tracking-widest text-white-foreground"
+		style="--wipe-accent: var(--white-foreground); --wipe-accent-fg: var(--white)"
 	>
 		<span>Send application</span>
 		<MoveRight class="size-5 transition-transform group-hover:translate-x-0.5" />

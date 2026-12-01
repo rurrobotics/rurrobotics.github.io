@@ -24,7 +24,7 @@ const { name, invalid = false, ...attrs } = Astro.props;
 			required
 			aria-invalid={invalid ? "true" : undefined}
 			aria-describedby={invalid ? `${name}-error` : undefined}
-			class="w-full cursor-pointer appearance-none border-4 border-black bg-background py-3 pr-12 pl-4 font-sans text-base text-foreground has-[option[value='']:checked]:text-muted aria-invalid:border-primary focus-visible:border-tertiary focus-visible:outline-none"
+			class="w-full cursor-pointer appearance-none border-4 border-border bg-background py-3 pr-12 pl-4 font-sans text-base text-foreground has-[option[value='']:checked]:text-muted aria-invalid:border-primary focus-visible:border-tertiary focus-visible:outline-none"
 		>
 			<slot />
 		</select>
